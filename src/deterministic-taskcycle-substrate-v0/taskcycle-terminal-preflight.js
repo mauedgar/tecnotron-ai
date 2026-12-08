@@ -9,7 +9,7 @@ const LEGACY_IDS = Object.freeze(['implementation', ...REQUIRED_PENDING_IDS]);
 const CONSUMERS = Object.freeze({
   LEGACY_FIXED_NINE: Object.freeze({
     source_path: 'src/deterministic-taskcycle-substrate-v0/taskcycle-post-phase1-lifecycle.js',
-    source_blob: '176daa642301a80181578da04f88a6ccd1d01d6b',
+    source_blob: '0030ae0082695996d51625272f20abe19017d12d',
   }),
   EXACT_ORIGINAL_OBLIGATIONS: Object.freeze({
     source_path: 'src/deterministic-taskcycle-substrate-v0/taskcycle-closure-compatibility.js',
